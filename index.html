@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Imrose | Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Mohammad Imrose</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <canvas id="hero-canvas"></canvas>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Software</span>
+                    <span class="title-line">Engineer</span>
+                </h1>
+                <p class="hero-subtitle">Crafting digital experiences with code and creativity</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('projects')">View Projects</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('contact')">Get In Touch</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-content">
+                        <i class="fas fa-code"></i>
+                        <h3>Full Stack</h3>
+                        <p>Modern and efficient software development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Passionate about creating impactful digital solutions</h3>
+                    <p>I’m a Computer Science graduate from Sacramento State and a former Software Engineer at the California Department of Technology (Critical Services). I’ve built ServiceSync, a scheduling platform for small businesses, and led the redesign of the TMF application webpages to improve usability and meet ADA accessibility standards.</p>
+                </div>
+                <div class="about-visual">
+                    <!-- Floating Code Snippet -->
+                    <div class="floating-code">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="code-title">portfolio.js</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code class="language-javascript">
+<span class="keyword">const</span> <span class="variable">developer</span> = {
+  <span class="property">name</span>: <span class="string">'Mohammad Imrose'</span>,
+  <span class="property">role</span>: <span class="string">'Software Engineer'</span>,
+  <span class="property">passion</span>: <span class="string">'Creating digital solutions'</span>,
+  <span class="property">skills</span>: [<span class="string">'React'</span>, <span class="string">'TypeScript'</span>, <span class="string">'Node.js'</span>],
+  <span class="property">getCode</span>() {
+    <span class="keyword">return</span> <span class="string">'Clean & Efficient'</span>;
+  }
+};
+                            </code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- Job 1 -->
+                <div class="experience-card" data-aos="fade-up">
+                    <div class="card-content">
+                        <div class="company-info">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="job-details">
+                                <h3 class="job-title">Software Engineer</h3>
+                                <h4 class="company-name">California Department of Technology</h4>
+                                <p class="location"><i class="fas fa-map-marker-alt"></i> Rancho Cordova, CA</p>
+                                <p class="duration"><i class="fas fa-calendar-alt"></i> Dec 2023 - Dec 2024</p>
+                            </div>
+                        </div>
+                        <div class="achievements">
+                            <h5>Key Achievements:</h5>
+                            <ul>
+                                <li>Managed complete project process from planning to testing, ensuring timely and cost-effective delivery</li>
+                                <li>Engineered scalable, maintainable user interfaces with React.js and Next.js, enhancing application performance by 30%</li>
+                                <li>Performed rigorous QA testing and debugging, resolving over 50 critical issues for seamless, cross-browser compatibility</li>
+                            </ul>
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">QA Testing</span>
+                            <span class="tech-tag">Project Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-content">
+                        <div class="company-info">
+                            <div class="company-logo">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="job-details">
+                                <h3 class="job-title">Software Engineering Intern</h3>
+                                <h4 class="company-name">Shuhash</h4>
+                                <p class="location"><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                                <p class="duration"><i class="fas fa-calendar-alt"></i> Jul 2019 - Jul 2021</p>
+                            </div>
+                        </div>
+                        <div class="achievements">
+                            <h5>Key Achievements:</h5>
+                            <ul>
+                                <li>Optimized frontend bundle size by 35%, resulting in 20% faster page load times</li>
+                                <li>Converted UX wireframes into interactive web pages, boosting user satisfaction by 15% based on internal surveys</li>
+                                <li>Collaborated with cross-functional teams to maintain consistent branding and optimize user experience across devices</li>
+                            </ul>
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Frontend Optimization</span>
+                            <span class="tech-tag">UX/UI Design</span>
+                            <span class="tech-tag">Wireframing</span>
+                            <span class="tech-tag">Cross-functional Collaboration</span>
+                            <span class="tech-tag">Performance Optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-tree-container">
+                <!-- Frontend Category -->
+                <div class="skill-category" data-experience="3 years+">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3 class="category-title">Frontend</h3>
+                    </div>
+                    <div class="experience-tooltip">3 years+</div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="skill-name">React</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <div class="skill-name">TypeScript</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="skill-name">Next.js</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="skill-name">Tailwind</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="skill-name">Three.js</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Backend Category -->
+                <div class="skill-category" data-experience="2 years+">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3 class="category-title">Backend</h3>
+                    </div>
+                    <div class="experience-tooltip">2 years+</div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="skill-name">Node.js</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="skill-name">Python</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="skill-name">MongoDB</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="skill-name">GraphQL</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- DevOps & Cloud Category -->
+                <div class="skill-category" data-experience="1 years+">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3 class="category-title">DevOps & Cloud</h3>
+                    </div>
+                    <div class="experience-tooltip">1 years+</div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-aws"></i>
+                            </div>
+                            <div class="skill-name">AWS</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-docker"></i>
+                            </div>
+                            <div class="skill-name">Docker</div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="skill-name">Git</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-content">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>Bachelor of Science in Computer Science</h3>
+                        <h4>California State University - Sacramento</h4>
+                        <p class="education-period">Aug 2021 ➔ May 2025</p>
+                        <p class="education-description">Bachelor's in Computer Science, building expertise in key areas, including: Programming Methodologies, Systems Programming, Data Structures, Database Management, Computer Networking, Algorithm Analysis. Developing practical skills in software engineering, computer architecture, and applied computing.</p>
+                        <div class="education-achievements">
+                            <span class="achievement-tag">PROGRAMMING CONCEPTS</span>
+                            <span class="achievement-tag">DATA STRUCTURES</span>
+                            <span class="achievement-tag">SYSTEMS PROGRAMMING</span>
+                            <span class="achievement-tag">DATABASE MANAGEMENT</span>
+                            <span class="achievement-tag">COMPUTER NETWORKING</span>
+                            <span class="achievement-tag">ALGORITHM ANALYSIS</span>
+                            <span class="achievement-tag">COMPUTER GRAPHICS</span>
+                            <span class="achievement-tag">BUSINESS AND COMPUTER ETHICS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>Higher Secondary in Science</h3>
+                        <h4>Saint Joseph Higher Secondary School</h4>
+                        <p class="education-period">Jul 2018 ➔ May 2021</p>
+                        <p class="education-description">Completed a comprehensive higher secondary program with a concentration in physics, chemistry, biology, and information technology, including: Advanced Physics, Chemistry Principles, Biology and Life Sciences, Information Technology Applications. Applied knowledge and practical skills to develop solutions, combining academic excellence with innovative thinking.</p>
+                        <div class="education-achievements">
+                            <span class="achievement-tag">HIGHER SECONDARY EDUCATION</span>
+                            <span class="achievement-tag">PHYSICS</span>
+                            <span class="achievement-tag">CHEMISTRY</span>
+                            <span class="achievement-tag">BIOLOGY</span>
+                            <span class="achievement-tag">INFORMATION TECHNOLOGY</span>
+                            <span class="achievement-tag">RESEARCH</span>
+                            <span class="achievement-tag">INNOVATION</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Team-Best-Effort/ServiceSyncAdmin" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                    </div>
+                                         <div class="project-content">
+                         <div class="project-header">
+                             <h3>ServiceSync Admin</h3>
+                             <a href="https://github.com/Team-Best-Effort/ServiceSyncAdmin" target="_blank" class="project-github-link">
+                                 <i class="fab fa-github"></i>
+                             </a>
+                         </div>
+                         <p>Comprehensive business management platform for small-medium trade businesses. Features job scheduling, employee tracking, and payroll integration with QuickBooks API.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">TypeScript</span>
+                             <span class="tech-tag">React</span>
+                             <span class="tech-tag">Firebase</span>
+                             <span class="tech-tag">AWS</span>
+                         </div>
+                     </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Taufiqimrose/advising-app" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                                         <div class="project-content">
+                         <div class="project-header">
+                             <h3>Academic Advising App</h3>
+                             <a href="https://github.com/Taufiqimrose/advising-app" target="_blank" class="project-github-link">
+                                 <i class="fab fa-github"></i>
+                             </a>
+                         </div>
+                         <p>Next.js application for academic advising and student management. Features modern UI with TypeScript and responsive design for educational institutions.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Next.js</span>
+                             <span class="tech-tag">TypeScript</span>
+                             <span class="tech-tag">Tailwind CSS</span>
+                         </div>
+                     </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/maxscottrutherford/CSC165RestaurantSim" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-pizza-slice"></i>
+                        </div>
+                    </div>
+                                         <div class="project-content">
+                         <div class="project-header">
+                             <h3>Gordon's Pizza Restaurant</h3>
+                             <a href="https://github.com/maxscottrutherford/CSC165RestaurantSim" target="_blank" class="project-github-link">
+                                 <i class="fab fa-github"></i>
+                             </a>
+                         </div>
+                         <p>3D simulation video game built with OpenGL graphics. Features realistic restaurant management gameplay with 3D rendering, physics, and interactive customer service mechanics.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Java</span>
+                             <span class="tech-tag">JOGL</span>
+                             <span class="tech-tag">JOML</span>
+                             <span class="tech-tag">OpenGL</span>
+                         </div>
+                     </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Taufiqimrose/NASA-Asteroids-NeoWs-API-Research-Project" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-meteor"></i>
+                        </div>
+                    </div>
+                                         <div class="project-content">
+                         <div class="project-header">
+                             <h3>NASA Asteroids Research</h3>
+                             <a href="https://github.com/Taufiqimrose/NASA-Asteroids-NeoWs-API-Research-Project" target="_blank" class="project-github-link">
+                                 <i class="fab fa-github"></i>
+                             </a>
+                         </div>
+                         <p>Research project utilizing NASA's Near Earth Object Web Service (NeoWs) API. Analyzes asteroid data and provides insights into near-Earth objects and space research.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Python</span>
+                             <span class="tech-tag">NASA API</span>
+                             <span class="tech-tag">Data Analysis</span>
+                         </div>
+                     </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Taufiqimrose/Sac-Run" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                    </div>
+                                         <div class="project-content">
+                         <div class="project-header">
+                             <h3>Sac Run</h3>
+                             <a href="https://github.com/Taufiqimrose/Sac-Run" target="_blank" class="project-github-link">
+                                 <i class="fab fa-github"></i>
+                             </a>
+                         </div>
+                         <p>Mobile application for runners in Sacramento area. Features route tracking, community features, and fitness analytics to enhance the running experience.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">React Native</span>
+                             <span class="tech-tag">GPS Tracking</span>
+                             <span class="tech-tag">Mobile App</span>
+                         </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>taufiqsaimun@gmail.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (279) 386-2167</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Sacramento, CA</span>
+                        </div>
+                    </div>
+                                         <div class="social-links">
+                         <a href="https://github.com/Taufiqimrose" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                         <a href="https://www.linkedin.com/in/mohammad-taufique-imrose" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+                         <a href="mailto:taufiqsaimun@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                     </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mohammad Taufique Imrose. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
