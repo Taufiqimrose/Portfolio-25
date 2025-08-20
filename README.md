@@ -158,7 +158,7 @@ This project is configured for AWS Amplify deployment:
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source
 
 ## 🤝 Contributing
 
